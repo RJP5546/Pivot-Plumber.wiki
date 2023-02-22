@@ -98,17 +98,20 @@ everywhere! Go pivot those pipes! <o:p></o:p></span></p>
  mso-position-horizontal-relative:margin;mso-position-vertical:absolute;
  mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;
  mso-width-relative:margin;mso-height-relative:margin'>
- <v:imagedata src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image004.png"
+ <v:imagedata src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/Cover%20Sketch.png"
   o:title="A picture containing text&#10;&#10;Description automatically generated"/>
  <w:wrap anchorx="margin"/>
 </v:shape><![endif]--><![if !vml]><span style='mso-ignore:vglayout;position:
 absolute;z-index:-1895821312;margin-left:0px;margin-top:1px;width:433px;
 height:309px'><img width=433 height=309
-src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image005.png"
+src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/Cover%20Sketch.png"
 alt="A picture containing text&#10;&#10;Description automatically generated"
 v:shapes="Picture_x0020_1"></span><![endif]><br clear=all style='mso-special-character:
 line-break;page-break-before:always'>
 <o:p></o:p></p>
+
+<p class=MsoNormal><b><u><span style='font-size:14.0pt;line-height:107%'><o:p><span
+ style='text-decoration:none'>&nbsp;</span></o:p></span></u></b></p>
 
 <p class=MsoNormal><b><span style='font-size:18.0pt;line-height:107%'>Game Features<o:p></o:p></span></b></p>
 
@@ -180,13 +183,13 @@ Select options.<b><u><o:p></o:p></u></b></span></p>
  mso-position-horizontal-relative:margin;mso-position-vertical:absolute;
  mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;
  mso-width-relative:page;mso-height-relative:page'>
- <v:imagedata src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image006.png"
+ <v:imagedata src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/3x3Grid.png"
   o:title=""/>
  <w:wrap anchorx="margin"/>
 </v:shape><![endif]--><![if !vml]><span style='mso-ignore:vglayout;position:
 absolute;z-index:-1895819264;margin-left:0px;margin-top:1px;width:272px;
 height:272px'><img width=272 height=272
-src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image007.png"
+src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/3x3Grid.png"
 v:shapes="Picture_x0020_3"></span><![endif]><!--[if gte vml 1]><v:shape id="Picture_x0020_4"
  o:spid="_x0000_s1029" type="#_x0000_t75" alt="A picture containing text, bib&#10;&#10;Description automatically generated"
  style='position:absolute;margin-left:0;margin-top:227.95pt;width:279pt;
@@ -197,18 +200,21 @@ v:shapes="Picture_x0020_3"></span><![endif]><!--[if gte vml 1]><v:shape id="Pict
  mso-position-horizontal-relative:margin;mso-position-vertical:absolute;
  mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;
  mso-width-relative:page;mso-height-relative:page'>
- <v:imagedata src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image008.png"
+ <v:imagedata src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/3x3Grid.png"
   o:title="A picture containing text, bib&#10;&#10;Description automatically generated"/>
  <w:wrap anchorx="margin"/>
 </v:shape><![endif]--><![if !vml]><span style='mso-ignore:vglayout;position:
 absolute;z-index:-1895818240;margin-left:0px;margin-top:304px;width:372px;
 height:266px'><img width=372 height=266
-src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image009.png"
+src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/Pipe%20Shapes.png"
 alt="A picture containing text, bib&#10;&#10;Description automatically generated"
 v:shapes="Picture_x0020_4"></span><![endif]><b><span style='font-size:18.0pt;
 line-height:107%'><br clear=all style='mso-special-character:line-break;
 page-break-before:always'>
 <o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b><u><span style='font-size:14.0pt;line-height:107%'><o:p><span
+ style='text-decoration:none'>&nbsp;</span></o:p></span></u></b></p>
 
 <p class=MsoNormal><b><span style='font-size:18.0pt;line-height:107%'>Platform
 Requirements<o:p></o:p></span></b></p>
@@ -249,17 +255,20 @@ Access<o:p></o:p></span></p>
  mso-wrap-distance-bottom:0;mso-position-horizontal:right;
  mso-position-horizontal-relative:margin;mso-position-vertical:absolute;
  mso-position-vertical-relative:text'>
- <v:imagedata src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image010.png"
+ <v:imagedata src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/WebBased.png"
   o:title="Chart&#10;&#10;Description automatically generated"/>
  <w:wrap anchorx="margin"/>
 </v:shape><![endif]--><![if !vml]><span style='mso-ignore:vglayout;position:
 absolute;z-index:-1895820288;margin-left:400px;margin-top:65px;width:624px;
 height:424px'><img width=624 height=424
-src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image011.jpg"
+src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/WebBased.png"
 alt="Chart&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_2"></span><![endif]><b><span
 style='font-size:18.0pt;line-height:107%'><br clear=all style='mso-special-character:
 line-break;page-break-before:always'>
 <o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b><u><span style='font-size:14.0pt;line-height:107%'><o:p><span
+ style='text-decoration:none'>&nbsp;</span></o:p></span></u></b></p>
 
 <p class=MsoNormal><b><span style='font-size:18.0pt;line-height:107%'>Game Objectives<o:p></o:p></span></b></p>
 
@@ -278,17 +287,20 @@ receive. The player’s goal is to get the highest score possible on each stage.
  mso-wrap-distance-bottom:0;mso-position-horizontal:center;
  mso-position-horizontal-relative:margin;mso-position-vertical:absolute;
  mso-position-vertical-relative:text'>
- <v:imagedata src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image012.png"
+ <v:imagedata src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/GameObjective.png"
   o:title=""/>
  <w:wrap anchorx="margin"/>
 </v:shape><![endif]--><![if !vml]><span style='mso-ignore:vglayout;position:
 absolute;z-index:-1895817216;margin-left:0px;margin-top:92px;width:480px;
 height:480px'><img width=480 height=480
-src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image013.png"
+src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/GameObjective.png"
 v:shapes="Picture_x0020_5"></span><![endif]><b><span style='font-size:18.0pt;
 line-height:107%'><br clear=all style='mso-special-character:line-break;
 page-break-before:always'>
 <o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b><u><span style='font-size:14.0pt;line-height:107%'><o:p><span
+ style='text-decoration:none'>&nbsp;</span></o:p></span></u></b></p>
 
 <p class=MsoNormal><b><span style='font-size:18.0pt;line-height:107%'>Game
 Synopsis<o:p></o:p></span></b></p>
@@ -321,12 +333,12 @@ higher score.<o:p></o:p></span></p>
  mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;
  mso-position-horizontal-relative:text;mso-position-vertical:absolute;
  mso-position-vertical-relative:text'>
- <v:imagedata src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image014.png"
+ <v:imagedata src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/HighScore.png"
   o:title="A picture containing shape&#10;&#10;Description automatically generated"/>
 </v:shape><![endif]--><![if !vml]><span style='mso-ignore:vglayout;position:
 absolute;z-index:-1895816192;margin-left:0px;margin-top:0px;width:624px;
 height:446px'><img width=624 height=446
-src="file:///C:/Users/r_mpe/AppData/Local/Temp/msohtmlclip1/01/clip_image015.jpg"
+src="https://github.com/RJP5546/Pivot-Plumber/blob/main/WikiPhotos/HighScore.png"
 alt="A picture containing shape&#10;&#10;Description automatically generated"
 v:shapes="Picture_x0020_6"></span><![endif]><span style='font-size:14.0pt;
 line-height:107%'><o:p></o:p></span></p>
